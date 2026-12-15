@@ -1,0 +1,7 @@
+Package: iqbalvazhayil
+Version: 1.0
+Section: utils
+Priority: optional
+Architecture: all
+Maintainer: Mohammed Iqbal <iqbalvazhayil2468@gmail.com>
+Description: Animated terminal greeting application
