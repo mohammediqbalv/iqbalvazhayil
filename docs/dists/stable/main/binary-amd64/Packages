@@ -1,0 +1,13 @@
+Package: iqbalvazhayil
+Version: 1.0
+Architecture: all
+Maintainer: Mohammed Iqbal <iqbalvazhayil2468@gmail.com>
+Filename: pool/main/iqbalvazhayil.deb
+Size: 832
+MD5sum: ffc63a9197dba9194efc886b223ddc74
+SHA1: 94d79bf8a23e748a7d5302464f66f7b2c59fa5a5
+SHA256: 0a122e7fb332d9ce1c873e6961d2095771bd23cac2da5acea7a6b9bcc74a020c
+Section: utils
+Priority: optional
+Description: Animated terminal greeting application
+
