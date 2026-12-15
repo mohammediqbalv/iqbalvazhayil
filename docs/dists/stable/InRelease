@@ -1,36 +1,39 @@
 -----BEGIN PGP SIGNED MESSAGE-----
 Hash: SHA512
 
-Date: Tue, 15 Dec 2026 11:30:49 +0000
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Tue, 15 Dec 2026 11:52:57 +0000
+Description: Iqbalvazhayil APT Repository
+Label: iqbalvazhayil
+Origin: Mohammed Iqbal
+Suite: stable
 MD5Sum:
- 270268ee17e8ce5498d2b31188f2fee2               38 Release
  31f243b3139eabfa209d72f60a6c61be              407 main/binary-amd64/Packages
  cbb9301cdefea8491e4c8a2b44d08f1f              321 main/binary-amd64/Packages.gz
 SHA1:
- 2b21c05d23e9231b2bd192d15cade1d2ad7be8bd               38 Release
  cf7968dff87416a4ab8210ee6dedd0429a4165e4              407 main/binary-amd64/Packages
  5e8eea90d47c9b7ece421fc686adc2f6f1e1c3f0              321 main/binary-amd64/Packages.gz
 SHA256:
- b80cff8e691ca6d1707ad0a563c4774c89b52b6392498a2a4e40359cf2002684               38 Release
  65cd1ec97b8100de2f82cf16ae35345c4e47554f77da7657ea0ca11eb3a23238              407 main/binary-amd64/Packages
  3a157e908603348c1351b12a22046914d1092184454305416a88249e1229ae68              321 main/binary-amd64/Packages.gz
 SHA512:
- bbd1e1ed791cdee17d06f9fdada6e2a3e0a3dcc00bb8a08939465e59fca89b08790cc07623feb516d9a16b3bd8315fa69f4515f8840013cf7ecd39e0cffe2848               38 Release
  be912fa11c4be5422f69a1df45652992e5aa9b2607bc07f2185147166e15871b8357403add8f1282d5c983d3a81ce87d02bd3fa807ec5393d6194fa72c7aa1fb              407 main/binary-amd64/Packages
  5eaac2c041435850a3e6c238e1f83ee54bdf08ae0856a83a9bc0f7898d6315f783d35ef0c99d569fee7fc3af6b1a7d86533462b0ccca8a96f3c8535de8a9770f              321 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE9J2fYVZYyPjZN8/EC+Ko4wK/DWsFAmshJPYACgkQC+Ko4wK/
-DWttyA//X5yfa0u90CjM93caOxOnL9wqmrtT7ro2qlIx9/gUOv1XPmvYJEnK307D
-vWc53Yq2PTiVff8QgFiegpsZrX/8eAASl/GK48vHIR3GQ5j5tQR5ywO6iWF+HMld
-f4O0rYercL20jIVFjvUavb8CnDUN3vtuBLXoLRa2OM1O3sjvigR0b+elAKD1c0KX
-b3CPFnoZnje8/CX/HjrT9EysJDdywmqg6V/JgBThBChRIgvMjAJaFiB2okmj5qJv
-Iie9KrI4LWvoKlZw6Q8qVsWk2izctMB/DwZ/IqMxMtsQI60U58dpoJO5+Eokqou7
-sCTASiBLbSO4GgKMtcMAqsIPP2mbU3UmAQXi/cPH0k/6k7Jig3A1Acc4KB4pEAnu
-c2BBk2pu5rXpPoIz/yf1iFTxwmioPVusNBpzsHaXMxyb/0xOrBa/kvFKgA7RMoF3
-/zoehY9mFQfdFPGgBUo80aQJH9PVegrqwISSP0M5tTNiRi9CcVuq3dPEwrDvgs09
-ohV+ycso2xgYzoB4yQSJfV9Kz+tFLK0RtxwJP8Wx1FICwANo+e86Z1lZr9Xv+oa6
-vfncVufBK1o/oDHqVBklg5Jy/CLqBsnl1LRIsK4q8NCw3WrpndvnQtlzJAYdXis4
-yZs1zLd21uLqkmG3j3CFjU0HkF1nDQG/4U1/WqHpu68GolA3sVY=
-=WxW0
+iQIzBAEBCgAdFiEE9J2fYVZYyPjZN8/EC+Ko4wK/DWsFAmshKkYACgkQC+Ko4wK/
+DWvPQA//dQcQHB6s7KthJqpwX67tazl3pizN/XByKF8HtKiHcLWnTn92cbDgBdD6
+Tw/jsWm4tXuJ4ncPOD1FbH1uHEkkjqAJRSfERncu1cLzJehrO+bF7jAbjKZv/IUj
+61wneVMecEeILBsPtcF7CFgmGnnISuLU9EhonxRgVt0zdQ17xhSN9irMZvVMM/W6
+NZlzGCRZSQGCJDpVR2cSVQZO0BheX+vsGMfPEWHcu4ih9wIb+OwqzVSMqP94QQOQ
+DcBd7eIKiqKdNzbJCUDaqH1n3a+qa9GjpsJT/Y59zDdkeS6nZ7zJLhM8dexsvtyc
+29d3wqNMqaPf5AGdfjV9GXynKWO4tMuswMgG1FYUHn96M4MgZtQmUKANYjlurxD8
++Ugpv1yMTCcj3L0odqeF0m+P4fR0yhesB6qYMx9aoBaotWizVanyFEkni+8/rhga
+iPx58O4o+gRt2nW7Pu/Y4BXTahbd3uo8qAxLJl25NOteNAH3y+QwAczfz5sHWH0d
+0DFTBgFvzj9YRM0ZUkTlChS2PpUEoiYGTCNSzY8BRyp7YIgwVAajRLbobQ3t+QZC
+KwMCP3/SLtoSnaF26qGczIIPhI3NVFWWWL6NzwB0oIrgmr2ixsEegwK/luu0uOTE
+5NGfJsFuCo6MlRTNzHVQnjodbsFkdzf80j1r7AMcJ1T8fO71feY=
+=1NM9
 -----END PGP SIGNATURE-----
